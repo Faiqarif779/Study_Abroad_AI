@@ -1,0 +1,47 @@
+[
+    {
+        "country": "Germany",
+        "funding": "DAAD and university scholarships",
+        "language": "German or English, depending on program",
+        "cost": "Living costs and financial proof need verification",
+        "work": "Check current student work regulations",
+        "post_study": "Check current residence rules",
+        "official_url": "https://www.study-in-germany.de/"
+    },
+    {
+        "country": "China",
+        "funding": "CSC and university scholarships",
+        "language": "Chinese or English, depending on program",
+        "cost": "Varies by city and university",
+        "work": "Check applicable student work permissions",
+        "post_study": "Check current immigration rules",
+        "official_url": "https://www.campuschina.org/"
+    },
+    {
+        "country": "Japan",
+        "funding": "MEXT and university scholarships",
+        "language": "Japanese or English, depending on program",
+        "cost": "Varies by city and university",
+        "work": "Permission and limits apply",
+        "post_study": "Check current immigration rules",
+        "official_url": "https://www.studyinjapan.go.jp/en/"
+    },
+    {
+        "country": "Hungary",
+        "funding": "Stipendium Hungaricum",
+        "language": "Program dependent",
+        "cost": "Varies by city and accommodation",
+        "work": "Check current student regulations",
+        "post_study": "Check current immigration rules",
+        "official_url": "https://stipendiumhungaricum.hu/"
+    },
+    {
+        "country": "Italy",
+        "funding": "Regional and university scholarships",
+        "language": "Italian or English, depending on program",
+        "cost": "Varies by region",
+        "work": "Check current student regulations",
+        "post_study": "Check current immigration rules",
+        "official_url": "https://www.universitaly.it/"
+    }
+]

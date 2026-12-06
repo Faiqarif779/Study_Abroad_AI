@@ -1,0 +1,125 @@
+[
+    {
+        "id": "MEXT",
+        "name": "Japanese Government MEXT Scholarship",
+        "country": "Japan",
+        "degrees": [
+            "Masters",
+            "PhD",
+            "Undergraduate"
+        ],
+        "funding_type": "Fully funded",
+        "nationalities": [
+            "Pakistani"
+        ],
+        "official_url": "https://www.studyinjapan.go.jp/en/",
+        "deadline": null,
+        "cgpa_requirement": "Check current category guidelines",
+        "language": "Category and university dependent",
+        "benefits": "Verify current official guidelines",
+        "verification": "Unverified",
+        "last_verified": null
+    },
+    {
+        "id": "CSC",
+        "name": "Chinese Government Scholarship",
+        "country": "China",
+        "degrees": [
+            "Masters",
+            "PhD",
+            "Undergraduate"
+        ],
+        "funding_type": "Fully funded",
+        "nationalities": [
+            "Pakistani"
+        ],
+        "official_url": "https://www.campuschina.org/",
+        "deadline": null,
+        "cgpa_requirement": "Program dependent",
+        "language": "Program dependent",
+        "benefits": "Verify current official guidelines",
+        "verification": "Unverified",
+        "last_verified": null
+    },
+    {
+        "id": "ERASMUS",
+        "name": "Erasmus Mundus Joint Masters",
+        "country": "Europe",
+        "degrees": [
+            "Masters"
+        ],
+        "funding_type": "Fully funded or program-specific",
+        "nationalities": [
+            "Pakistani"
+        ],
+        "official_url": "https://erasmus-plus.ec.europa.eu/",
+        "deadline": null,
+        "cgpa_requirement": "Program dependent",
+        "language": "Program dependent",
+        "benefits": "Check individual program",
+        "verification": "Unverified",
+        "last_verified": null
+    },
+    {
+        "id": "DAAD",
+        "name": "DAAD Scholarships",
+        "country": "Germany",
+        "degrees": [
+            "Masters",
+            "PhD"
+        ],
+        "funding_type": "Program dependent",
+        "nationalities": [
+            "Pakistani"
+        ],
+        "official_url": "https://www.daad.de/en/",
+        "deadline": null,
+        "cgpa_requirement": "Program dependent",
+        "language": "Program dependent",
+        "benefits": "Check individual scholarship",
+        "verification": "Unverified",
+        "last_verified": null
+    },
+    {
+        "id": "STIPENDIUM",
+        "name": "Stipendium Hungaricum",
+        "country": "Hungary",
+        "degrees": [
+            "Undergraduate",
+            "Masters",
+            "PhD"
+        ],
+        "funding_type": "Funded; coverage varies",
+        "nationalities": [
+            "Pakistani"
+        ],
+        "official_url": "https://stipendiumhungaricum.hu/",
+        "deadline": null,
+        "cgpa_requirement": "Check current country-specific call",
+        "language": "Program dependent",
+        "benefits": "Check current official call",
+        "verification": "Unverified",
+        "last_verified": null
+    },
+    {
+        "id": "TURKIYE",
+        "name": "Türkiye Scholarships",
+        "country": "Türkiye",
+        "degrees": [
+            "Undergraduate",
+            "Masters",
+            "PhD"
+        ],
+        "funding_type": "Fully funded",
+        "nationalities": [
+            "Pakistani"
+        ],
+        "official_url": "https://www.turkiyeburslari.gov.tr/",
+        "deadline": null,
+        "cgpa_requirement": "Check current level-specific criteria",
+        "language": "Program dependent",
+        "benefits": "Check current official guidelines",
+        "verification": "Unverified",
+        "last_verified": null
+    }
+]
