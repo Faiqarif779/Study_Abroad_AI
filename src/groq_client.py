@@ -1,22 +1,24 @@
-
 import os
+import time
 import streamlit as st
 from groq import Groq
 
+try:
+    API_KEY = st.secrets.get("Study_Abroad_API_KEY", "")
+except Exception:
+    API_KEY = ""
+
+if not API_KEY:
+    API_KEY = os.getenv("Study_Abroad_API_KEY", "")
+
 MODEL = os.getenv(
     "GROQ_MODEL",
-    st.secrets.get("GROQ_MODEL", "openai/gpt-oss-120b")
+    "openai/gpt-oss-120b"
 )
 
-API_KEY = os.getenv("GROQ_API_KEY")
-
 if not API_KEY:
-    try:
-        API_KEY = st.secrets["GROQ_API_KEY"]
-    except Exception:
-        API_KEY = None
-
-if not API_KEY:
-    raise ValueError("GROQ_API_KEY is missing.")
+    raise ValueError(
+        "GROQ_API_KEY is missing. Check Streamlit Cloud Secrets."
+    )
 
 client = Groq(api_key=API_KEY)
