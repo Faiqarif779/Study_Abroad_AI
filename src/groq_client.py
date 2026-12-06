@@ -4,12 +4,12 @@ import streamlit as st
 from groq import Groq
 
 try:
-    API_KEY = st.secrets.get("Study_Abroad_API_KEY", "")
+    API_KEY = st.secrets.get("GROQ_API_KEY", "")
 except Exception:
     API_KEY = ""
 
 if not API_KEY:
-    API_KEY = os.getenv("Study_Abroad_API_KEY", "")
+    API_KEY = os.getenv("GROQ_API_KEY", "")
 
 MODEL = os.getenv(
     "GROQ_MODEL",
