@@ -194,6 +194,7 @@ if page == "Dashboard":
         st.info("Start by completing your student profile.")
         if st.button("Create My Profile"):
             st.session_state["go_profile"] = True
+            st.rerun()
     else:
         applications = get_applications()
         completion = completion_score(profile)
