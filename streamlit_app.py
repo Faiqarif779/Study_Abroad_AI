@@ -152,20 +152,31 @@ def show_scholarship(item):
 st.sidebar.title("🌍 Study Abroad AI")
 st.sidebar.caption("Your international scholarship assistant")
 
+
+pages = [
+    "Dashboard",
+    "My Profile",
+    "AI Scholarship Analyzer",
+    "Find Scholarships",
+    "My Roadmap",
+    "Country Comparison",
+    "AI Advisor",
+    "Application Tracker",
+    "Settings"
+]
+
+if "selected_page" not in st.session_state:
+    st.session_state.selected_page = "Dashboard"
+
+if st.session_state.pop("go_profile", False):
+    st.session_state.selected_page = "My Profile"
+
 page = st.sidebar.radio(
     "Navigation",
-    [
-        "Dashboard",
-        "My Profile",
-        "AI Scholarship Analyzer",
-        "Find Scholarships",
-        "My Roadmap",
-        "Country Comparison",
-        "AI Advisor",
-        "Application Tracker",
-        "Settings"
-    ]
+    pages,
+    key="selected_page"
 )
+
 
 st.sidebar.divider()
 st.sidebar.caption("Powered by Groq AI")
